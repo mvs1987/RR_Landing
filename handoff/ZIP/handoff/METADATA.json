@@ -1,0 +1,91 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "url": "https://rustrocket.io/",
+      "title": "Rust Rocket — Solana Telegram Trading Bot | Non-custodial, high-speed, %-based fees",
+      "description": "Trade Solana memecoins from Telegram with a non-custodial bot. High-speed routing, measured p50/p95 latency and same-block rates. Transparent percentage-only fees from 0.6%.",
+      "keywords": [
+        "solana trading bot",
+        "telegram trading bot",
+        "memecoin sniping",
+        "copy trading",
+        "non-custodial",
+        "low-latency",
+        "same-block",
+        "percentage-only fees"
+      ],
+      "canonical": "https://rustrocket.io/",
+      "robots": "index, follow",
+      "openGraph": {
+        "type": "website",
+        "title": "Rust Rocket — Solana Telegram Trading Bot",
+        "description": "Non-custodial · high-speed routing · measured performance",
+        "image": "/og-image.jpg",
+        "url": "https://rustrocket.io/"
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "title": "Rust Rocket — Solana Telegram Trading Bot",
+        "description": "High-speed, non-custodial, %-only fees",
+        "image": "/og-image.jpg"
+      },
+      "jsonLd": [
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://rustrocket.io/#software",
+          "name": "Rust Rocket",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Telegram"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://rustrocket.io/#organization",
+          "name": "Rust Rocket"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://rustrocket.io/#faq"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://rustrocket.io/#webpage"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://rustrocket.io/#website"
+        }
+      ]
+    },
+    {
+      "route": "/methodology",
+      "url": "https://rustrocket.io/methodology",
+      "title": "Methodology - Rust Rocket Trading Performance",
+      "description": "Detailed methodology behind Rust Rocket's performance metrics, speed measurements, and trading execution transparency.",
+      "keywords": [
+        "trading methodology",
+        "performance metrics",
+        "speed measurement",
+        "execution transparency",
+        "solana trading"
+      ],
+      "canonical": "https://rustrocket.io/methodology",
+      "robots": "index, follow",
+      "openGraph": {
+        "type": "article",
+        "title": "Methodology - Rust Rocket Trading Performance",
+        "description": "How we measure and report trading performance metrics",
+        "image": "/og-image.jpg",
+        "url": "https://rustrocket.io/methodology"
+      },
+      "twitter": {
+        "card": "summary",
+        "title": "Methodology - Rust Rocket Trading Performance",
+        "description": "Performance measurement methodology",
+        "image": "/og-image.jpg"
+      },
+      "jsonLd": []
+    }
+  ],
+  "timestamp": "2025-10-27T15:00:00.000Z"
+}

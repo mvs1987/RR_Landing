@@ -1,0 +1,146 @@
+{
+  "flags": [
+    {
+      "name": "NEXT_PUBLIC_NODE_ENV",
+      "defaultValue": "undefined",
+      "type": "string",
+      "description": "Application environment setting",
+      "usage": [
+        "app/api/metrics/export/route.ts",
+        "app/api/metrics/summary/route.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "NODE_ENV",
+        "NODE_ENV"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_TELEGRAM_DEEPLINK",
+      "defaultValue": "undefined",
+      "type": "string",
+      "description": "Telegram integration configuration",
+      "usage": [
+        "components/header.tsx",
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "NEXT_PUBLIC_TELEGRAM_DEEPLINK",
+        "NEXT_PUBLIC_TELEGRAM_DEEPLINK",
+        "NEXT_PUBLIC_TELEGRAM_DEEPLINK"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_APP_ENV",
+      "defaultValue": "production",
+      "type": "string",
+      "description": "Application environment setting",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "NEXT_PUBLIC_APP_ENV"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_GA_ID",
+      "defaultValue": "undefined",
+      "type": "string",
+      "description": "Analytics tracking configuration",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "NEXT_PUBLIC_GA_ID"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_METRICS_ENDPOINT",
+      "defaultValue": "process.env.RR_METRICS_URL ?? ",
+      "type": "string",
+      "description": "Metrics collection configuration",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "METRICS_ENDPOINT"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_RR_METRICS_URL",
+      "defaultValue": "",
+      "type": "string",
+      "description": "Metrics collection configuration",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "RR_METRICS_URL"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_METRICS_API_KEY",
+      "defaultValue": "",
+      "type": "string",
+      "description": "Metrics collection configuration",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "METRICS_API_KEY"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_SHOW_COPY_METRICS",
+      "defaultValue": "false",
+      "type": "boolean",
+      "description": "Feature visibility toggle",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "SHOW_COPY_METRICS"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_SHOW_RELAY_BADGE",
+      "defaultValue": "true",
+      "type": "boolean",
+      "description": "Feature visibility toggle",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "SHOW_RELAY_BADGE"
+      ]
+    },
+    {
+      "name": "NEXT_PUBLIC_ONRAMP_ENABLED",
+      "defaultValue": "false",
+      "type": "boolean",
+      "description": "Feature enable/disable flag",
+      "usage": [
+        "lib/config.ts"
+      ],
+      "source": "env",
+      "environment": [
+        "ONRAMP_ENABLED"
+      ]
+    }
+  ],
+  "summary": {
+    "totalFlags": 10,
+    "envVars": 10,
+    "configVars": 0,
+    "featureFlags": 3
+  },
+  "timestamp": "2025-10-27T14:51:10.671Z"
+}

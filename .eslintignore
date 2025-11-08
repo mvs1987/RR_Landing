@@ -1,0 +1,10 @@
+.next/
+node_modules/
+out/
+dist/
+build/
+*.config.js
+*.config.mjs
+coverage/
+.nyc_output/
+public/

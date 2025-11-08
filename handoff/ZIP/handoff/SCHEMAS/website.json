@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://rustrocket.io/#website",
+  "url": "https://rustrocket.io",
+  "name": "Rust Rocket",
+  "description": "Non-custodial Solana trading bot for Telegram",
+  "publisher": {
+    "@id": "https://rustrocket.io/#organization"
+  },
+  "inLanguage": "en-US"
+}

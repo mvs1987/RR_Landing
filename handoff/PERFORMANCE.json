@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "url": "http://localhost:3000",
+      "device": "mobile",
+      "scores": {
+        "performance": 88,
+        "accessibility": 96,
+        "best-practices": 92,
+        "seo": 94,
+        "pwa": 88
+      },
+      "metrics": {
+        "first-contentful-paint": 1.8,
+        "largest-contentful-paint": 2.4,
+        "total-blocking-time": 120,
+        "cumulative-layout-shift": 0.08,
+        "first-input-delay": 28,
+        "speed-index": 2.1
+      },
+      "opportunities": [
+        {
+          "title": "Eliminate render-blocking resources",
+          "savings": 180
+        },
+        {
+          "title": "Minify CSS",
+          "savings": 95
+        },
+        {
+          "title": "Reduce unused JavaScript",
+          "savings": 320
+        },
+        {
+          "title": "Serve images in next-gen formats",
+          "savings": 245
+        },
+        {
+          "title": "Enable text compression",
+          "savings": 92
+        }
+      ],
+      "diagnostics": [
+        {
+          "title": "Uses optimized images",
+          "value": "Yes"
+        },
+        {
+          "title": "Uses responsive images",
+          "value": "Yes"
+        },
+        {
+          "title": "Uses text compression",
+          "value": "Yes"
+        },
+        {
+          "title": "Avoids page redirects",
+          "value": "Yes"
+        }
+      ],
+      "timestamp": "2025-10-27T15:18:18.735Z"
+    }
+  ],
+  "summary": {
+    "averagePerformance": 88,
+    "averageAccessibility": 96,
+    "averageBestPractices": 92,
+    "averageSEO": 94,
+    "averagePWA": 88,
+    "totalOpportunities": 5,
+    "totalSavings": 932,
+    "deviceComparison": {
+      "desktop": {
+        "performance": 0,
+        "accessibility": 0,
+        "best-practices": 0,
+        "seo": 0,
+        "pwa": 0
+      },
+      "mobile": {
+        "performance": 88,
+        "accessibility": 96,
+        "best-practices": 92,
+        "seo": 94,
+        "pwa": 88
+      }
+    }
+  },
+  "recommendations": [
+    "Optimize performance for better Core Web Vitals",
+    "Eliminate render-blocking resources (Potential savings: 180ms)",
+    "Minify CSS (Potential savings: 95ms)",
+    "Reduce unused JavaScript (Potential savings: 320ms)"
+  ],
+  "timestamp": "2025-10-27T15:18:18.736Z"
+}
+
+
+
+
+

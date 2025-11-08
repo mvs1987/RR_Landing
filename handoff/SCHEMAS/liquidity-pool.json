@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://rustrocket.io/dex-pools#liquidity-dataset",
+  "name": "Solana DEX Liquidity Pools Dataset",
+  "description": "Real-time liquidity pool data for Solana DEXs including Raydium, Meteora DLMM, and HumidiFi dark pools",
+  "url": "https://rustrocket.io/dex-pools",
+  "provider": {
+    "@type": "Organization",
+    "name": "Rust Rocket",
+    "url": "https://rustrocket.io"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Volume (24h)",
+      "description": "Total trading volume in the last 24 hours",
+      "unitText": "USD"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total Value Locked (TVL)",
+      "description": "Total value of assets locked in the liquidity pool",
+      "unitText": "USD"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fee Rate",
+      "description": "Transaction fee rate for the pool",
+      "unitText": "PERCENT"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pool Status",
+      "description": "Current operational status of the pool",
+      "unitText": "STATUS"
+    }
+  ],
+  "measurementTechnique": "Real-time blockchain monitoring and DEX API integration",
+  "temporalCoverage": "2024-01-01/..",
+  "spatialCoverage": "Solana Blockchain",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://rustrocket.io/api/dex-pools/export?format=csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://rustrocket.io/api/dex-pools/export?format=json"
+    }
+  ]
+}

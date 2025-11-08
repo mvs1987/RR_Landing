@@ -1,0 +1,76 @@
+/* Extracted Styles - Rust Rocket Handoff */
+/* Generated: 2025-10-27T15:16:04.550Z */
+
+/* CSS Custom Properties */
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #0a0a0a;
+  --card-foreground: #ffffff;
+  --popover: #0a0a0a;
+  --popover-foreground: #ffffff;
+  --primary: #d4af37;
+  --primary-foreground: #ffffff;
+  --secondary: #141414;
+  --secondary-foreground: #ffffff;
+  --muted: #1a1a1a;
+  --muted-foreground: #888888;
+  --accent: #d4af37;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #1f1f1f;
+  --input: #141414;
+  --ring: #d4af37;
+  --gold: #d4af37;
+  --gold-dark: #8a6f1f;
+  --gold-light: #f4d03f;
+  --gold-text: #E3B341;
+  --text: #ffffff;
+  --muted: #888888;
+  --neon-green: #39ff14;
+  --neon-blue: #00d4ff;
+  --volt: #a7ff2f;
+  --dark-pool: #333333;
+  --radius: 0.75rem;
+}
+
+/* Text styling utility */
+.text-gradient-gold {
+    background: linear-gradient(135deg, #f4d03f 0%, #d4af37 50%, #8a6f1f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+/* Text styling utility */
+.text-gradient-neon {
+    background: linear-gradient(135deg, #39ff14 0%, #00d4ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+/* Text styling utility */
+.text-gold-text {
+    color: var(--gold-text);
+  }
+
+/* Background styling utility */
+.bg-black\/90 {
+      background-color: rgba(0, 0, 0, 0.9);
+    }
+
+/* Dark pool styling utility */
+.bg-dark-pool {
+      background-color: var(--dark-pool);
+    }
+
+.text-dark-pool {
+      color: var(--dark-pool);
+    }
+
+.border-dark-pool {
+      border-color: var(--dark-pool);
+    }
+

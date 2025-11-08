@@ -1,0 +1,87 @@
+{
+  "routes": [
+    {
+      "path": "/dex-pools",
+      "type": "page",
+      "filePath": "dex-pools/page.tsx",
+      "hasDynamic": false,
+      "segments": [
+        "dex-pools"
+      ]
+    },
+    {
+      "path": "/methodology",
+      "type": "page",
+      "filePath": "methodology/page.tsx",
+      "hasDynamic": false,
+      "segments": [
+        "methodology"
+      ]
+    },
+    {
+      "path": "/",
+      "type": "page",
+      "filePath": "page.tsx",
+      "hasDynamic": false,
+      "segments": []
+    },
+    {
+      "path": "/api/metrics/export",
+      "type": "api",
+      "filePath": "api/metrics/export/route.ts",
+      "hasDynamic": false,
+      "segments": [
+        "api",
+        "metrics",
+        "export"
+      ]
+    },
+    {
+      "path": "/api/metrics",
+      "type": "api",
+      "filePath": "api/metrics/route.ts",
+      "hasDynamic": false,
+      "segments": [
+        "api",
+        "metrics"
+      ]
+    },
+    {
+      "path": "/api/metrics/summary",
+      "type": "api",
+      "filePath": "api/metrics/summary/route.ts",
+      "hasDynamic": false,
+      "segments": [
+        "api",
+        "metrics",
+        "summary"
+      ]
+    },
+    {
+      "path": "/",
+      "type": "layout",
+      "filePath": "layout.tsx",
+      "hasDynamic": false,
+      "segments": []
+    }
+  ],
+  "layoutTree": {
+    "root": {
+      "file": "layout.tsx",
+      "children": [
+        "/dex-pools",
+        "/methodology",
+        "/api/metrics/export",
+        "/api/metrics",
+        "/api/metrics/summary"
+      ]
+    }
+  },
+  "anchors": [],
+  "sitemap": [
+    "https://rustrocket.io/",
+    "https://rustrocket.io/dex-pools",
+    "https://rustrocket.io/methodology"
+  ],
+  "timestamp": "2025-10-27T15:15:22.042Z"
+}

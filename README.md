@@ -1,91 +1,162 @@
 # Rust Rocket - Solana Telegram Trading Bot
 
-High-speed, non-custodial Solana memecoin trading directly from Telegram with transparent performance metrics.
+Marketing-Landing-Page für Rust Rocket, einen hochperformanten, non-custodial Solana Trading Bot für Telegram.
 
 ## Features
 
-- ⚡ **High-Speed Execution**: Measured p50/p95 latency with same-block fill rates
-- 🔒 **Non-Custodial**: MPC wallets for maximum security
-- 📊 **Live Metrics**: Real-time performance tracking and transparency
-- 🌐 **Multi-DEX Support**: Raydium, Meteora DLMM, and HumidiFi integration
-- 💰 **Percentage-Only Fees**: 0.6% to 1.5% per successful trade, no monthly fees
-- 📱 **Telegram Native**: Seamless trading experience in Telegram
+- ⚡ **High-Speed Execution**: Gemessene p50/p95 Latenz mit Same-Block Fill Rates
+- 🔒 **Non-Custodial**: MPC Wallets für maximale Sicherheit
+- 📊 **Live Metrics**: Echtzeit-Performance-Tracking und Transparenz
+- 🌐 **Multi-DEX Support**: Raydium, Meteora DLMM, Jupiter Prediction Markets
+- 💰 **Percentage-Only Fees**: 0.6% bis 1.5% pro erfolgreichem Trade, keine monatlichen Gebühren
+- 📱 **Telegram Native**: Nahtlose Trading-Erfahrung in Telegram
 
-## DEX Integration
+## Tech Stack
 
-Rust Rocket supports multiple Solana DEXs for optimal liquidity and execution:
+- **Framework**: Next.js 16 (App Router)
+- **UI**: React 19, Tailwind CSS 4, shadcn/ui
+- **Animationen**: Framer Motion
+- **Daten-Fetching**: SWR
+- **Validierung**: Zod
+- **TypeScript**: Vollständig typisiert
+- **Analytics**: Vercel Analytics
 
-- **Raydium**: Leading AMM with $500M+ daily volume
-- **Meteora DLMM**: Dynamic liquidity with anti-sniper protection
-- **HumidiFi**: Dark pools for institutional-grade trading
+## Projektstruktur
 
-### DEX Pool Monitoring
+```
+rust-rocket-marketing/
+├── app/                    # Next.js App Router
+│   ├── api/               # API Routes (Metrics)
+│   ├── dex-pools/         # DEX Pool Übersicht
+│   ├── legal/             # Legal Pages
+│   ├── methodology/       # Methodik
+│   └── page.tsx           # Homepage
+├── components/            # React Komponenten
+│   ├── ui/               # Basis UI-Komponenten (shadcn/ui)
+│   ├── header.tsx        # Header-Komponente
+│   ├── hero-section.tsx  # Hero Section
+│   ├── network-section.tsx # Network Section
+│   └── ...               # Weitere Sections
+├── lib/                   # Utilities
+│   ├── analytics.ts      # Analytics-Funktionen
+│   ├── config.ts         # App-Konfiguration
+│   ├── utils.ts          # Helper-Funktionen
+│   └── validation.ts     # Validierungs-Schemas
+└── public/               # Statische Assets
+```
 
-Monitor live DEX pool data including:
-- Real-time volume and TVL
-- Performance metrics
-- Contract addresses
-- Fee structures
+## Installation & Development
 
-## Development
+### Voraussetzungen
+
+- Node.js 18+
+- npm oder yarn
 
 ### Setup
 
 ```bash
+# Dependencies installieren
 npm install
+
+# Development Server starten
 npm run dev
 ```
 
-### DEX Updates Workflow
+Server läuft auf: http://localhost:3000
 
-To update DEX integrations and pool data:
+### Verfügbare Scripts
 
 ```bash
-# 1. Update DEX pool data (requires web_search for latest trends)
-npm run update-dex
-
-# 2. Test the updated integration
-npm run build
-npm run handoff:all
-
-# 3. Validate performance metrics
-npm run lh:desktop
-npm run lh:mobile
-npm run audit:a11y
-
-# 4. Deploy with DEX updates
-npm run deploy
+npm run dev        # Development Server (Port 3000)
+npm run build      # Production Build erstellen
+npm run start      # Production Server starten
+npm run typecheck  # TypeScript Type-Check
+npm run analyze    # Bundle-Analyse
 ```
 
-### Scripts
+## API Endpoints
 
-- `npm run handoff:all` - Complete audit and handoff generation
-- `npm run update-dex` - Update DEX pool data and metrics
-- `npm run lh:desktop` - Desktop Lighthouse performance audit
-- `npm run lh:mobile` - Mobile Lighthouse performance audit
-- `npm run audit:a11y` - Accessibility audit
+### Metrics API
 
-## Performance Metrics
+- `GET /api/metrics/summary` - Performance Metriken (p50, p95, Same-Block Rate)
+- `GET /api/metrics` - Vollständige Metriken-Dokumentation
+- `GET /api/metrics/export` - CSV Export der Metriken
 
-All performance claims are backed by live metrics:
+Beispiel Response:
 
-- **p50 Latency**: Median execution time ≤ 750ms
-- **p95 Latency**: 95th percentile ≤ 1.3s
-- **Same-Block Fill Rate**: ≥ 75% of trades confirmed in the same block
+```json
+{
+  "p50": 810,
+  "p95": 1290,
+  "sameBlockRate": 92,
+  "sampleSize": 130,
+  "window": "60min",
+  "timestamp": 1762594278619,
+  "status": "ok"
+}
+```
 
-Metrics are collected in real-time and updated every 60 seconds.
+## Performance Metriken
 
-## Security
+Alle Performance-Claims sind durch Live-Metriken belegt:
+
+- **p50 Latency**: Median Execution Time ≈ 700-900ms
+- **p95 Latency**: 95. Perzentil ≤ 1.3s
+- **Same-Block Fill Rate**: ≥ 75% der Trades im selben Block bestätigt
+
+Metriken werden in Echtzeit gesammelt und jede Minute über ein rollendes 60-Minuten-Fenster aktualisiert.
+
+## DEX Pool Integration
+
+Unterstützte DEX Pools:
+
+- **Raydium**: AMM mit hoher Liquidität
+- **Meteora DLMM**: Dynamic Liquidity Market Maker
+- **Jupiter Prediction Markets**: Event-basiertes Trading (Kalshi Integration)
+
+Details unter: `/dex-pools`
+
+## Deployment
+
+Das Projekt ist deployment-ready für:
+
+- Vercel (empfohlen)
+- Netlify
+- Jeden Node.js-Host
+
+### Vercel Deployment
+
+```bash
+npm run build
+# Push to GitHub und verbinde mit Vercel
+```
+
+## Sicherheit
 
 - SOC2 Compliant
-- Non-custodial MPC wallet architecture
-- End-to-end encryption
-- No private key storage
+- Non-custodial MPC Wallet Architektur
+- Content Security Policy (CSP) Headers
+- End-to-End Verschlüsselung
+- Keine Private Key Speicherung
 
-## License
+## Legal & Compliance
 
-MIT License - see LICENSE file for details.
+Alle Legal-Seiten verfügbar unter `/legal/`:
+
+- Terms of Service
+- Privacy Policy
+- Disclaimer
+- Risk Disclosure
 
 ## Disclaimer
 
-Performance varies with network conditions, slot timing, and priority-fee settings. No guarantees. Nothing herein is financial advice.
+Performance variiert mit Netzwerkbedingungen, Slot-Timing und Priority-Fee-Einstellungen. Keine Garantien. Dies ist keine Finanzberatung.
+
+## Support
+
+- Telegram: [@rustrocket](https://t.me/rustrocket)
+- Twitter: [@rustrocket](https://twitter.com/rustrocket)
+
+---
+
+**Rust Rocket International Ltd.** · Seychelles
